@@ -1,0 +1,4 @@
+interface:
+  display_name: "Odluka o paketićima"
+  short_description: "Pripremi PDF odluke o isplati za dečje paketiće"
+  default_prompt: "Koristi $odluka-o-paketicima da pripremiš PDF odluke za ovu godinu prema važećem iznosu Poreske uprave."

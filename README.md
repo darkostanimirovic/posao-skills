@@ -6,6 +6,7 @@ Cilj ovog repoa je da na jednom mestu skuplja korisne i ponovo upotrebljive skil
 
 Trenutni fokus:
 
+- izrada PDF odluka o isplati za paketiće deci zaposlenih
 - generisanje `IPS QR` kodova za plaćanje
 - obračun godišnjeg poreza na dohodak građana kroz `PP GPDG`
 
@@ -53,6 +54,10 @@ Pomaže u obračunu i proveri prijave za srpski godišnji porez na dohodak građ
 Lokacija:
 
 - `skills/godisnji-porez-na-dohodak-gradjana/`
+
+### [`odluka-o-paketicima`](skills/odluka-o-paketicima/SKILL.md)
+
+Pravi PDF odluke za jedno ili više dece. Ako ne zadaš iznos, agent proverava važeći iznos na sajtu Poreske uprave. Pita samo za podatke koji nedostaju. Putanje do [memoranduma i potpisa](AGENTS.md) možeš da navedeš u lokalnom `AGENTS.md` firme.
 
 ## Kako se koristi
 
